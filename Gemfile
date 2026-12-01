@@ -13,4 +13,4 @@ gem "rubocop-performance", "~> 1.23", require: false
 gem "rubocop-rake", "~> 0.7.0", require: false
 gem "simplecov", "~> 0.22.0", require: false
 gem "simplecov-small-badge", "0.2.7", require: false
-gem "test-unit", "~> 3.6"
+gem "test-unit", "~> 3.7"
